@@ -1,7 +1,7 @@
 class Map {
 	constructor() {
 		this.map = L.map('mapid').setView([49.4404591, 1.0939658], 13)
-		this.url = 'https://api.jcdecaux.com/vls/v1/stations?contract=rouen&apiKey=***REMOVED***'
+		this.url = 'https://api.jcdecaux.com/vls/v1/stations?contract=rouen&apiKey=' + window.VELIB_API_KEY
 		this.statutStation = document.querySelector('#statutStation')
 		this.dataStations = document.querySelector('#dataStations')
 		this.btnReserver = document.querySelector('#btn-Reserver')
