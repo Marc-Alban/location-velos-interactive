@@ -6,7 +6,7 @@ class RestoreData
         this.lastName = document.querySelector("#dataClientLastName")   
         this.firstName = document.querySelector("#dataClientFirstName")   
         this.nameStationDataReservation = document.querySelector('#nameStationDataReservation')   
-        this.addressSattionDataReservation = document.querySelector('#addressSattionDataReservation')
+        this.addressStationDataReservation = document.querySelector('#addressStationDataReservation')
         this.dataCanvasDom = document.querySelector('#dataCanvasDom')
         this.time = document.querySelector('#time')
         this.dataStations = document.querySelector('#dataStations')
@@ -20,16 +20,12 @@ class RestoreData
 
         if(sessionStorage.length > 0  )
         {
-            if(isNaN(sessionStorage.minutes) && isNaN(sessionStorage.secondes))
-            {
-                console.log('pas de minute et de seconde')
-            }
-            else
+            if (!isNaN(sessionStorage.minutes) || !isNaN(sessionStorage.secondes))
             {
                 this.infos.style.display = "block"
                 this.lastName.innerHTML = localStorage.getItem('nom')
                 this.firstName.innerHTML = localStorage.getItem('prenom')
-                this.addressSattionDataReservation.innerHTML = sessionStorage.getItem('Adresse de la Station') 
+                this.addressStationDataReservation.innerHTML = sessionStorage.getItem('Adresse de la Station') 
                 this.nameStationDataReservation.innerHTML = sessionStorage.getItem('Nom de la Station')
                 this.dataCanvasDom.src = sessionStorage.getItem('dataCanvas')
                 this.dataStations.style.display = 'none'
@@ -47,7 +43,6 @@ class RestoreData
         }
         else
         {
-            console.log('sessionStorage est vide')
             this.infos.style.display = "none"
         }
 

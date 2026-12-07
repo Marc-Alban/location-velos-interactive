@@ -17,7 +17,7 @@ class Infos {
     this.dataClientLastName = document.querySelector('#dataClientLastName')
     this.dataClientFirstName = document.querySelector('#dataClientFirstName')
     this.nameStationDataReservation = document.querySelector('#nameStationDataReservation')
-    this.addressSattionDataReservation = document.querySelector('#addressSattionDataReservation')
+    this.addressStationDataReservation = document.querySelector('#addressStationDataReservation')
     this.dataCanvasDom = document.querySelector('#dataCanvasDom')
     this.messageError = document.querySelector('#messageError')
     this.clickBtnReserver()
@@ -94,7 +94,7 @@ class Infos {
         this.dataClientLastName.innerHTML = localStorage.getItem('nom')
         this.dataClientFirstName.innerHTML = localStorage.getItem('prenom')
         this.nameStationDataReservation.innerHTML = sessionStorage.getItem('Nom de la Station')
-        this.addressSattionDataReservation.innerHTML = sessionStorage.getItem('Adresse de la Station')
+        this.addressStationDataReservation.innerHTML = sessionStorage.getItem('Adresse de la Station')
         this.dataCanvasDom.src = sessionStorage.getItem('dataCanvas')
     })
   }

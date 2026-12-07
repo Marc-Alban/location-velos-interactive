@@ -5,6 +5,7 @@ class Canvas {
     this.btnClear = document.querySelector('.btnReset')
     this.btnValidation = document.querySelector('.btnValider')
     this.formCanvas = document.querySelector('.formCanvas')
+    this.messageError = document.querySelector('#messageError')
     this.information = document.querySelector('#information')
     this.draw = false
     this.canvas.toDataURL()
@@ -116,8 +117,9 @@ class Canvas {
 
         this.information.style.display = 'block'
         this.formCanvas.style.display = 'none'
+        this.messageError.textContent = ''
       } else {
-        alert('Signer s\'il vous plait')
+        this.messageError.textContent = 'Merci de signer avant de valider votre réservation.'
       }
       e.preventDefault()
     })
