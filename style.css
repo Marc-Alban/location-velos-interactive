@@ -557,3 +557,159 @@ textarea:focus-visible {
 #trait-slider {
     border-color: var(--couleur-secondaire);
 }
+
+/*---PANNEAUX DE RESERVATION---*/
+
+#dataStations,
+.formReservation,
+.formCanvas {
+    background: var(--couleur-fond);
+    border: 1px solid #e0ddca;
+    border-radius: 8px;
+    box-shadow: var(--ombre-carte);
+    padding: 16px;
+}
+
+#dataStations h3 {
+    border-bottom: 2px solid var(--couleur-secondaire);
+    padding-bottom: 8px;
+    margin-top: 0;
+}
+
+#dataStations p {
+    height: auto;
+    min-height: 18px;
+}
+
+#nameStation {
+    font-weight: 700;
+}
+
+#btn-Reserver {
+    margin-top: 8px;
+    padding: 10px 30px;
+}
+
+/* Formulaires */
+.formReservation input[type="text"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #c9c5b2;
+    border-radius: 4px;
+    font-size: 16px;
+    background: #fff;
+}
+
+.formReservation input[type="text"]:focus {
+    border-color: var(--couleur-primaire);
+    box-shadow: 0 0 0 3px rgba(91, 173, 211, 0.25);
+    outline: 0;
+}
+
+.formReservation label {
+    font-weight: 600;
+}
+
+.formReservation .btnVelo,
+.formCanvas .btnVelo {
+    width: 100%;
+    padding: 10px 30px;
+    font-size: 0.95rem;
+}
+
+#messageError {
+    color: var(--couleur-accent);
+    font-weight: 600;
+    padding: 8px 4px;
+    text-align: center;
+}
+
+#validInput {
+    padding: 6px 4px;
+    text-align: center;
+}
+
+/* Canvas de signature */
+.formCanvas h3 {
+    margin-top: 0;
+}
+
+#my-canvas,
+#canvas {
+    display: block;
+    margin: 10px auto;
+    cursor: crosshair;
+}
+
+#divbutton {
+    margin-bottom: 8px;
+}
+
+/* Recapitulatif de reservation */
+#information {
+    border-top: 4px solid var(--couleur-primaire);
+    padding-bottom: 24px;
+}
+
+#information h2 {
+    padding: 16px 0;
+}
+
+#recapReservation>div {
+    padding: 8px 16px;
+}
+
+#dataCanvasDom {
+    box-shadow: var(--ombre-carte);
+}
+
+/* Etats de la reservation */
+#infosDecompte {
+    font-size: 1.15rem;
+}
+
+#textElt {
+    color: var(--couleur-texte);
+    font-weight: 700;
+}
+
+#time {
+    color: var(--couleur-primaire);
+    font-weight: 700;
+}
+
+#stopReservation {
+    color: var(--couleur-accent);
+    font-weight: 600;
+}
+
+#endReservation {
+    color: #1e7d32;
+    font-weight: 600;
+}
+
+/* Responsive mobile */
+@media screen and (max-width: 550px) {
+
+    #dataStations,
+    .formReservation,
+    .formCanvas {
+        width: 100%;
+        max-width: 340px;
+        box-sizing: border-box;
+        margin: 12px auto 0;
+    }
+
+    #mapid {
+        width: 100%;
+    }
+
+    #mapAndData {
+        padding: 40px 12px;
+    }
+
+    #dataCanvasDom {
+        max-width: 100%;
+    }
+}
